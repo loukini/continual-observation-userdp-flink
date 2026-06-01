@@ -1,0 +1,52 @@
+{
+    "dataset": "movietweetings",
+    "total_records": 921398,
+    "unique_users": 71707,
+    "unique_items": 38013,
+    "max_user_contribution": 2875,
+    "most_active_user": "17405",
+    "date_min": "2013-02-28",
+    "date_max": "2021-11-24",
+    "top_10_users": [
+        {
+            "userId": "17405",
+            "count": 2875
+        },
+        {
+            "userId": "26962",
+            "count": 2070
+        },
+        {
+            "userId": "40861",
+            "count": 1924
+        },
+        {
+            "userId": "69530",
+            "count": 1770
+        },
+        {
+            "userId": "69827",
+            "count": 1606
+        },
+        {
+            "userId": "2216",
+            "count": 1377
+        },
+        {
+            "userId": "71586",
+            "count": 1369
+        },
+        {
+            "userId": "3664",
+            "count": 1274
+        },
+        {
+            "userId": "46803",
+            "count": 1190
+        },
+        {
+            "userId": "68019",
+            "count": 1187
+        }
+    ]
+}
